@@ -22,8 +22,8 @@ CSParseWeaponInfo( SWEP , [[WeaponData
 
 	// Weapon characteristics:
 	"Penetration"			"2"
-	"Damage"			"36"
-	"Range"				"8192"
+	"Damage"			"18"
+	"Range"				"99999"
 	"RangeModifier"			"0.98"
 	"Bullets"			"1"
 	"CycleTime"			"0.1"
